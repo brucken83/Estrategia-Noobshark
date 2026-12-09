@@ -1,68 +1,18 @@
 {
-  "updated_at_utc": "2026-12-08T19:58:23.262615+00:00",
+  "updated_at_utc": "2026-12-09T04:32:01.105045+00:00",
   "equity": 100000.0,
   "positions": {},
   "events": [],
   "snapshots": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "side": "WAIT",
-      "price": 47653.05,
-      "atr": 334.0864285714285,
-      "poc": 47647.601624999996,
-      "wvwap": 46884.81963142498,
-      "structure": "BULLISH",
-      "rsi14": 78.66777263196713,
-      "lsr": null,
-      "oi_change_pct": null,
-      "fng": 7,
-      "cvd_slope": -118.06099999999788,
-      "long_sentiment_score": 0,
-      "short_sentiment_score": 1,
-      "long_sentiment_breakdown": {
-        "funding_proxy": 0,
-        "cvd": 0,
-        "liquidation_proxy": 0,
-        "oi_context": 0,
-        "lsr": 0
-      },
-      "short_sentiment_breakdown": {
-        "funding_proxy": 0,
-        "cvd": 1,
-        "liquidation_proxy": 0,
-        "oi_context": 0,
-        "lsr": 0
-      }
+      "side": "ERROR",
+      "error": "Falha ao buscar candles para BTCUSDT. \u00daltimo erro: 451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=15m&limit=500"
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
-      "side": "WAIT",
-      "price": 1434.37,
-      "atr": 8.61928571428572,
-      "poc": 1458.3505,
-      "wvwap": 1437.9386084912896,
-      "structure": "BULLISH",
-      "rsi14": 67.99578429650434,
-      "lsr": null,
-      "oi_change_pct": null,
-      "fng": 7,
-      "cvd_slope": -1594.9116999999387,
-      "long_sentiment_score": 0,
-      "short_sentiment_score": 1,
-      "long_sentiment_breakdown": {
-        "funding_proxy": 0,
-        "cvd": 0,
-        "liquidation_proxy": 0,
-        "oi_context": 0,
-        "lsr": 0
-      },
-      "short_sentiment_breakdown": {
-        "funding_proxy": 0,
-        "cvd": 1,
-        "liquidation_proxy": 0,
-        "oi_context": 0,
-        "lsr": 0
-      }
+      "side": "ERROR",
+      "error": "Falha ao buscar candles para ETHUSDT. \u00daltimo erro: 451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=15m&limit=500"
     }
   },
   "config": {
