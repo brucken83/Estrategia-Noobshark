@@ -1,18 +1,68 @@
 {
-  "updated_at_utc": "2026-12-28T10:35:27.586442+00:00",
+  "updated_at_utc": "2026-12-28T21:08:10.213808+00:00",
   "equity": 100000.0,
   "positions": {},
   "events": [],
   "snapshots": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "side": "ERROR",
-      "error": "Falha ao buscar candles para BTCUSDT. \u00daltimo erro: 451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=15m&limit=500"
+      "side": "WAIT",
+      "price": 48748.75,
+      "atr": 129.29000000000087,
+      "poc": 48549.365625000006,
+      "wvwap": 48648.73445572529,
+      "structure": "BULLISH",
+      "rsi14": 59.8800755293538,
+      "lsr": null,
+      "oi_change_pct": null,
+      "fng": 13,
+      "cvd_slope": 918.4988300000005,
+      "long_sentiment_score": 1,
+      "short_sentiment_score": 0,
+      "long_sentiment_breakdown": {
+        "funding_proxy": 0,
+        "cvd": 1,
+        "liquidation_proxy": 0,
+        "oi_context": 0,
+        "lsr": 0
+      },
+      "short_sentiment_breakdown": {
+        "funding_proxy": 0,
+        "cvd": 0,
+        "liquidation_proxy": 0,
+        "oi_context": 0,
+        "lsr": 0
+      }
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
-      "side": "ERROR",
-      "error": "Falha ao buscar candles para ETHUSDT. \u00daltimo erro: 451 Client Error:  for url: https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=15m&limit=500"
+      "side": "WAIT",
+      "price": 1560.36,
+      "atr": 5.130714285714329,
+      "poc": 1533.66525,
+      "wvwap": 1544.8893981876895,
+      "structure": "BULLISH",
+      "rsi14": 75.84856396866857,
+      "lsr": null,
+      "oi_change_pct": null,
+      "fng": 13,
+      "cvd_slope": 5958.332999999999,
+      "long_sentiment_score": 1,
+      "short_sentiment_score": 0,
+      "long_sentiment_breakdown": {
+        "funding_proxy": 0,
+        "cvd": 1,
+        "liquidation_proxy": 0,
+        "oi_context": 0,
+        "lsr": 0
+      },
+      "short_sentiment_breakdown": {
+        "funding_proxy": 0,
+        "cvd": 0,
+        "liquidation_proxy": 0,
+        "oi_context": 0,
+        "lsr": 0
+      }
     }
   },
   "config": {
